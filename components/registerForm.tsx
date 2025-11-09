@@ -4,12 +4,11 @@ import { useState } from "react"
 import { useForm } from "react-hook-form"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { Button } from "@/components/ui/button"
-import { Mail, Lock, Eye, EyeOff, Loader2 } from "lucide-react"
+import { Lock, Eye, EyeOff, Loader2 } from "lucide-react"
 import { Input } from "./ui/input"
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "./ui/form"
 import { toast } from "sonner"
 import { RegistrationFormType, registrationSchema } from "@/lib/zodSchema"
-import { useRouter } from "next/router"
 import { useSignUpMutation } from "@/hooks/use-auth"
 
 
