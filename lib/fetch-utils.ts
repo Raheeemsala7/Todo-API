@@ -1,10 +1,10 @@
 
 import axios from 'axios'
 
-const BASE_URL = process.env.API_URL || "https://codeawy-todo-app-api.vercel.app/api/v1";
+// const BASE_URL = process.env.API_URL || "https://codeawy-todo-app-api.vercel.app/api/v1";
 
 const api = axios.create({
-    baseURL: BASE_URL,
+    // baseURL: BASE_URL,
     headers: {
         "Content-Type": "application/json",
     },
